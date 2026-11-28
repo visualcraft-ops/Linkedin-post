@@ -3549,6 +3549,17 @@
       "published": false,
       "post_urn": "",
       "type": "text"
+    },
+    {
+      "date": "2026-11-28",
+      "session": "evening",
+      "topic": "Weekend VM Inspiration",
+      "style": "listicle",
+      "file": "2026-11-28_evening_weekend-vm-inspiration.md",
+      "hash": "445baab9a26741edbf34f33fb632b48c",
+      "published": false,
+      "post_urn": "",
+      "type": "text"
     }
   ],
   "hashes": [
@@ -3874,6 +3885,7 @@
     "55a1d6428a72686dad7c0b7a9f58c206",
     "e49f3e916d0db15364a72a3ee6aa9153",
     "557ed7d1ed1bee4b4fd0844234a62172",
-    "64a022a1459913d96b0a845cb09d4b8c"
+    "64a022a1459913d96b0a845cb09d4b8c",
+    "445baab9a26741edbf34f33fb632b48c"
   ]
 }
