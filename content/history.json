@@ -3615,6 +3615,17 @@
       "published": false,
       "post_urn": "",
       "type": "text"
+    },
+    {
+      "date": "2026-12-02",
+      "session": "evening",
+      "topic": "Retail Display Life",
+      "style": "relatable_story",
+      "file": "2026-12-02_evening_retail-display-life.md",
+      "hash": "09e01bf3d6dfdb9da3fbe90912deddf1",
+      "published": false,
+      "post_urn": "",
+      "type": "text"
     }
   ],
   "hashes": [
@@ -3946,6 +3957,7 @@
     "96dac37da5f013550b37d1bb887835a9",
     "9a553fdfc419edb78523623a7a56efab",
     "fd34b8daabaa5d735a3979e1e7751ca3",
-    "54bd3192a507fe411cb34b06cf7fde9c"
+    "54bd3192a507fe411cb34b06cf7fde9c",
+    "09e01bf3d6dfdb9da3fbe90912deddf1"
   ]
 }
