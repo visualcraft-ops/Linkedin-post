@@ -3670,6 +3670,17 @@
       "published": false,
       "post_urn": "",
       "type": "text"
+    },
+    {
+      "date": "2026-12-05",
+      "session": "morning",
+      "topic": "Sustainable VM & Retail Innovation",
+      "style": "contrarian_take",
+      "file": "2026-12-05_sustainable-vm-retail-innovation.md",
+      "hash": "fdc52afb617e8077337871c4cbf35f41",
+      "published": false,
+      "post_urn": "",
+      "type": "text"
     }
   ],
   "hashes": [
@@ -4006,6 +4017,7 @@
     "9a71898947731cbd914adaeda9291d92",
     "0ee7bedf6797df045f72c1cb299a9176",
     "8b28a1c1fcfa49f0dc838795b2eed4c7",
-    "5a57898ac2f59dceefd0a25cfc6bbdc5"
+    "5a57898ac2f59dceefd0a25cfc6bbdc5",
+    "fdc52afb617e8077337871c4cbf35f41"
   ]
 }
