@@ -3725,6 +3725,17 @@
       "published": false,
       "post_urn": "",
       "type": "text"
+    },
+    {
+      "date": "2026-12-08",
+      "session": "evening",
+      "topic": "Vendor Red Flags & Wins",
+      "style": "debate_starter",
+      "file": "2026-12-08_evening_vendor-red-flags-wins.md",
+      "hash": "8fb087479642bb8192e049afa7435ff0",
+      "published": false,
+      "post_urn": "",
+      "type": "text"
     }
   ],
   "hashes": [
@@ -4066,6 +4077,7 @@
     "0c4855c393c175a22f4bf76fb2f2fcaf",
     "0bb3506893650311e689f5fc7a848da7",
     "96dac37da5f013550b37d1bb887835a9",
-    "62d54755b5ca72ed66bcb87c3696f30d"
+    "62d54755b5ca72ed66bcb87c3696f30d",
+    "8fb087479642bb8192e049afa7435ff0"
   ]
 }
