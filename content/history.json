@@ -3802,6 +3802,17 @@
       "published": false,
       "post_urn": "",
       "type": "text"
+    },
+    {
+      "date": "2026-12-11",
+      "session": "morning",
+      "topic": "Vendor Negotiation & Cost Optimization",
+      "style": "framework",
+      "file": "2026-12-11_vendor-negotiation-cost-optimization.md",
+      "hash": "c95fd12390d4183ea5fa59e77c00d8b1",
+      "published": false,
+      "post_urn": "",
+      "type": "text"
     }
   ],
   "hashes": [
@@ -4150,6 +4161,7 @@
     "a3214b7e36bcd5cda8f4abc66145eb9e",
     "a0ed8c12c078da8a382a0a8f91d73444",
     "68a2cafb2129793f285d0fbe9a029e97",
-    "557ed7d1ed1bee4b4fd0844234a62172"
+    "557ed7d1ed1bee4b4fd0844234a62172",
+    "c95fd12390d4183ea5fa59e77c00d8b1"
   ]
 }
