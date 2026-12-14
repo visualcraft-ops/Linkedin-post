@@ -3868,6 +3868,17 @@
       "published": false,
       "post_urn": "",
       "type": "text"
+    },
+    {
+      "date": "2026-12-14",
+      "session": "morning",
+      "topic": "Visual Merchandising",
+      "style": "actionable_tips",
+      "file": "2026-12-14_visual-merchandising.md",
+      "hash": "62d54755b5ca72ed66bcb87c3696f30d",
+      "published": false,
+      "post_urn": "",
+      "type": "text"
     }
   ],
   "hashes": [
@@ -4222,6 +4233,7 @@
     "05c0d63a3c592c8e41ede7e6e19c8689",
     "d95a6f2fe3358bcf04221e428b304b41",
     "99649b6a5123abd6904d77768bd8f322",
-    "65486594ad930dd4832ca6bb1db3dd32"
+    "65486594ad930dd4832ca6bb1db3dd32",
+    "62d54755b5ca72ed66bcb87c3696f30d"
   ]
 }
