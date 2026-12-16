@@ -25,4 +25,4 @@ What made YOUR best store launch successful? 👇
 
 #VisualMerchandising #VendorManagement #StoreLaunch #RetailStrategy
 
-💬 Store designers and merchandisers, I'd love your perspective.
+🔔 Store designers and merchandisers — what's your take?
