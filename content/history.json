@@ -4011,6 +4011,17 @@
       "published": false,
       "post_urn": "",
       "type": "text"
+    },
+    {
+      "date": "2026-12-20",
+      "session": "evening",
+      "topic": "Quick Commerce vs Physical Retail",
+      "style": "poll",
+      "file": "2026-12-20_evening_quick-commerce-vs-physical-retail.md",
+      "hash": "55a1d6428a72686dad7c0b7a9f58c206",
+      "published": false,
+      "post_urn": "",
+      "type": "poll"
     }
   ],
   "hashes": [
@@ -4378,6 +4389,7 @@
     "c8b6d74489f19b6b73d177de9006cd35",
     "04f14e4049770421cf6e9b03dc880b6b",
     "d84e8af902e55c94ee462442abd17f6f",
-    "9c46b4f7f7e9ff47afff33a6f948927c"
+    "9c46b4f7f7e9ff47afff33a6f948927c",
+    "55a1d6428a72686dad7c0b7a9f58c206"
   ]
 }
