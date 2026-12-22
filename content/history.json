@@ -4044,6 +4044,17 @@
       "published": false,
       "post_urn": "",
       "type": "text"
+    },
+    {
+      "date": "2026-12-22",
+      "session": "morning",
+      "topic": "Vendor Management & Sourcing",
+      "style": "thought_leadership",
+      "file": "2026-12-22_vendor-management-sourcing.md",
+      "hash": "64bec25f0f7fc5c8aefd3e0900d02be4",
+      "published": false,
+      "post_urn": "",
+      "type": "text"
     }
   ],
   "hashes": [
@@ -4414,6 +4425,7 @@
     "9c46b4f7f7e9ff47afff33a6f948927c",
     "55a1d6428a72686dad7c0b7a9f58c206",
     "5c0758afdb70119f30961fc73836e2dc",
-    "4a5b99402cdfd1895514bc246773d16a"
+    "4a5b99402cdfd1895514bc246773d16a",
+    "64bec25f0f7fc5c8aefd3e0900d02be4"
   ]
 }
