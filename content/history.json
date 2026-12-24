@@ -4088,6 +4088,17 @@
       "published": false,
       "post_urn": "",
       "type": "text"
+    },
+    {
+      "date": "2026-12-24",
+      "session": "morning",
+      "topic": "Retail Branding & Display Strategy",
+      "style": "personal_story",
+      "file": "2026-12-24_retail-branding-display-strategy.md",
+      "hash": "b86e0f8e1aea30e6f76f99af15aecf63",
+      "published": false,
+      "post_urn": "",
+      "type": "text"
     }
   ],
   "hashes": [
@@ -4462,6 +4473,7 @@
     "64bec25f0f7fc5c8aefd3e0900d02be4",
     "c6d41ac3bab899c86916a95acc0ac33a",
     "3b1b2185415614d8ad6af5dc36031458",
-    "cdf3117e9516d63075393a1c1c138bbb"
+    "cdf3117e9516d63075393a1c1c138bbb",
+    "b86e0f8e1aea30e6f76f99af15aecf63"
   ]
 }
