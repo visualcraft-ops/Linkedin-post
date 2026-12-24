@@ -4099,6 +4099,17 @@
       "published": false,
       "post_urn": "",
       "type": "text"
+    },
+    {
+      "date": "2026-12-24",
+      "session": "evening",
+      "topic": "AI in Visual Merchandising",
+      "style": "poll",
+      "file": "2026-12-24_evening_ai-in-visual-merchandising.md",
+      "hash": "fc6c5a6b7bac6967730f89d5a4a86cf0",
+      "published": false,
+      "post_urn": "",
+      "type": "poll"
     }
   ],
   "hashes": [
@@ -4474,6 +4485,7 @@
     "c6d41ac3bab899c86916a95acc0ac33a",
     "3b1b2185415614d8ad6af5dc36031458",
     "cdf3117e9516d63075393a1c1c138bbb",
-    "b86e0f8e1aea30e6f76f99af15aecf63"
+    "b86e0f8e1aea30e6f76f99af15aecf63",
+    "fc6c5a6b7bac6967730f89d5a4a86cf0"
   ]
 }
