@@ -4121,6 +4121,17 @@
       "published": false,
       "post_urn": "",
       "type": "text"
+    },
+    {
+      "date": "2026-12-25",
+      "session": "evening",
+      "topic": "Store Launch Stories",
+      "style": "gratitude_post",
+      "file": "2026-12-25_evening_store-launch-stories.md",
+      "hash": "9be31ee09b86d7cf6784901ba61a9390",
+      "published": false,
+      "post_urn": "",
+      "type": "text"
     }
   ],
   "hashes": [
@@ -4498,6 +4509,7 @@
     "cdf3117e9516d63075393a1c1c138bbb",
     "b86e0f8e1aea30e6f76f99af15aecf63",
     "fc6c5a6b7bac6967730f89d5a4a86cf0",
-    "2f140f4203e9b30a6252c6b4c8a7904d"
+    "2f140f4203e9b30a6252c6b4c8a7904d",
+    "9be31ee09b86d7cf6784901ba61a9390"
   ]
 }
