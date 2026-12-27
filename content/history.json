@@ -4154,6 +4154,17 @@
       "published": false,
       "post_urn": "",
       "type": "text"
+    },
+    {
+      "date": "2026-12-27",
+      "session": "morning",
+      "topic": "India Retail Trends & Future of Stores",
+      "style": "future_prediction",
+      "file": "2026-12-27_india-retail-trends-future-of-stores.md",
+      "hash": "6fa0424dc1045f4abe6c82d8ce322c9e",
+      "published": false,
+      "post_urn": "",
+      "type": "text"
     }
   ],
   "hashes": [
@@ -4534,6 +4545,7 @@
     "2f140f4203e9b30a6252c6b4c8a7904d",
     "9be31ee09b86d7cf6784901ba61a9390",
     "8cc25d09fcd7b72ba0831b7f1faa7648",
-    "9ab63f4c63e0eac3f036b96e53f6d0a2"
+    "9ab63f4c63e0eac3f036b96e53f6d0a2",
+    "6fa0424dc1045f4abe6c82d8ce322c9e"
   ]
 }
