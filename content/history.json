@@ -4176,6 +4176,17 @@
       "published": false,
       "post_urn": "",
       "type": "poll"
+    },
+    {
+      "date": "2026-12-28",
+      "session": "morning",
+      "topic": "Visual Merchandising",
+      "style": "actionable_tips",
+      "file": "2026-12-28_visual-merchandising.md",
+      "hash": "fa2cc2bd15a7bde88eabd9631193cbdf",
+      "published": false,
+      "post_urn": "",
+      "type": "text"
     }
   ],
   "hashes": [
@@ -4558,6 +4569,7 @@
     "8cc25d09fcd7b72ba0831b7f1faa7648",
     "9ab63f4c63e0eac3f036b96e53f6d0a2",
     "6fa0424dc1045f4abe6c82d8ce322c9e",
-    "a0ed8c12c078da8a382a0a8f91d73444"
+    "a0ed8c12c078da8a382a0a8f91d73444",
+    "fa2cc2bd15a7bde88eabd9631193cbdf"
   ]
 }
