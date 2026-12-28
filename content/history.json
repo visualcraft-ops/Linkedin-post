@@ -4187,6 +4187,17 @@
       "published": false,
       "post_urn": "",
       "type": "text"
+    },
+    {
+      "date": "2026-12-28",
+      "session": "evening",
+      "topic": "Quick VM Tip",
+      "style": "micro_content",
+      "file": "2026-12-28_evening_quick-vm-tip.md",
+      "hash": "75ee6cff960a69ca4b87e9d7f66ef2c1",
+      "published": false,
+      "post_urn": "",
+      "type": "text"
     }
   ],
   "hashes": [
@@ -4570,6 +4581,7 @@
     "9ab63f4c63e0eac3f036b96e53f6d0a2",
     "6fa0424dc1045f4abe6c82d8ce322c9e",
     "a0ed8c12c078da8a382a0a8f91d73444",
-    "fa2cc2bd15a7bde88eabd9631193cbdf"
+    "fa2cc2bd15a7bde88eabd9631193cbdf",
+    "75ee6cff960a69ca4b87e9d7f66ef2c1"
   ]
 }
