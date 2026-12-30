@@ -4220,6 +4220,17 @@
       "published": false,
       "post_urn": "",
       "type": "text"
+    },
+    {
+      "date": "2026-12-30",
+      "session": "morning",
+      "topic": "Store Design & Retail Tech",
+      "style": "case_study",
+      "file": "2026-12-30_store-design-retail-tech.md",
+      "hash": "9d4c8710c48b2671724ca5a85042f2d0",
+      "published": false,
+      "post_urn": "",
+      "type": "text"
     }
   ],
   "hashes": [
@@ -4606,6 +4617,7 @@
     "fa2cc2bd15a7bde88eabd9631193cbdf",
     "75ee6cff960a69ca4b87e9d7f66ef2c1",
     "897367998fa33f1724fd9940462e91ca",
-    "d8e5d75a86582774b7e495b8f17d5823"
+    "d8e5d75a86582774b7e495b8f17d5823",
+    "9d4c8710c48b2671724ca5a85042f2d0"
   ]
 }
